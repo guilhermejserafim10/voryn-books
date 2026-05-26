@@ -1,0 +1,336 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+  color: #ffffff;
+}
+
+/* HEADER */
+
+header {
+  background: #080c1f;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #111827;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  color: #66a3ff;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00c896;
+}
+
+/* MAIN */
+
+main {
+  min-height: 80vh;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 85vh;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-texto {
+  max-width: 750px;
+}
+
+.hero h2 {
+  font-size: 56px;
+  color: #66a3ff;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 22px;
+  color: #d1d5db;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* BOTÕES */
+
+.botao,
+.card a,
+.pagina a {
+  display: inline-block;
+  background: #00c896;
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.botao:hover,
+.card a:hover,
+.pagina a:hover {
+  background: #00a87d;
+  transform: translateY(-2px);
+}
+
+/* SEÇÕES */
+
+.produtos-home,
+.pagina {
+  padding: 80px 8%;
+}
+
+.produtos-home h2,
+.pagina h2 {
+  font-size: 42px;
+  color: #66a3ff;
+  margin-bottom: 40px;
+}
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #111827;
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid #1f2937;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00c896;
+  box-shadow: 0 0 25px rgba(0, 200, 150, 0.15);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: block;
+  object-fit: cover;
+}
+
+.card.card-pequeno {
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.card h3 {
+  color: #66a3ff;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.card p {
+  color: #d1d5db;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.card span {
+  display: block;
+  color: #00c896;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* PÁGINAS */
+
+.pagina p {
+  color: #d1d5db;
+  font-size: 20px;
+  line-height: 1.8;
+  max-width: 850px;
+  margin-bottom: 20px;
+}
+
+/* CONTATO */
+
+.contato-box {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.contato-item {
+  background: #111827;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #1f2937;
+}
+
+.contato-item h3 {
+  color: #66a3ff;
+  margin-bottom: 10px;
+}
+
+.contato-item a {
+  color: #00c896;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+/* FOOTER */
+
+footer {
+  background: #080c1f;
+  padding: 60px 8%;
+  margin-top: 80px;
+  border-top: 1px solid #111827;
+}
+
+.footer-conteudo {
+  text-align: center;
+}
+
+.footer-conteudo h2 {
+  color: #66a3ff;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.footer-conteudo p {
+  color: #d1d5db;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.footer-links {
+  margin-bottom: 30px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #00c896;
+}
+
+.footer-conteudo span {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero h2 {
+    font-size: 42px;
+  }
+
+  .hero p {
+    font-size: 20px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  .hero {
+    padding: 60px 6%;
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .produtos-home,
+  .pagina {
+    padding: 60px 6%;
+  }
+
+  .produtos-home h2,
+  .pagina h2 {
+    font-size: 34px;
+  }
+
+  .card {
+    padding: 24px;
+  }
+
+  .card span {
+    font-size: 22px;
+  }
+
+  .pagina p {
+    font-size: 18px;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+}
