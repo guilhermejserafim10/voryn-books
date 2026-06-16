@@ -4,30 +4,40 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>VORYN Books</title>
-  <link rel="stylesheet" href="style.css">
+
+  <link id="tema-site" rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="imagens/logo/favicon/favicon1/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
   <header>
-    <h1>VORYN Books</h1>
+    <div class="header-container">
 
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="produtos.html">Produtos</a>
-      <a href="sobre.html">Sobre</a>
-      <a href="contato.html">Contato</a>
-    </nav>
+      <div class="logo">
+        <img src="imagens/logo/favicon/favicon1/favicon.png" alt="Logo VORYN Books">
+        <h1>VORYN Books</h1>
+      </div>
+
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+
+      <button id="botao-tema" class="botao-tema" aria-label="Alternar tema">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+    </div>
   </header>
 
   <main>
 
     <section class="hero">
-
       <div class="hero-texto">
-
-        <h2>
-          Conhecimento digital para impulsionar sua evolução
-        </h2>
+        <h2>Conhecimento digital para impulsionar sua evolução</h2>
 
         <p>
           Explore eBooks e materiais digitais modernos sobre tecnologia,
@@ -37,35 +47,66 @@
         <a href="produtos.html" class="botao">
           Ver produtos
         </a>
-
       </div>
+    </section>
 
+    <section class="slogan">
+      <div class="slogan-conteudo">
+        <p>Vision creates opportunity.</p>
+        <p>Opportunity drives results.</p>
+        <p>Results define your Next level.</p>
+      </div>
+    </section>
+
+    <section class="beneficios">
+      <h2>Por que escolher a VORYN Books?</h2>
+
+      <div class="cards">
+        <div class="card">
+          <i class="fa-solid fa-book-open"></i>
+          <h3>Conhecimento</h3>
+          <p>Conteúdos práticos, organizados e diretos ao ponto.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Tecnologia</h3>
+          <p>Materiais voltados para habilidades importantes no mundo digital.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-chart-line"></i>
+          <h3>Evolução</h3>
+          <p>Aprendizado contínuo para desenvolvimento pessoal e profissional.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-bullseye"></i>
+          <h3>Resultados</h3>
+          <p>Conhecimento aplicado para transformar ideias em oportunidades.</p>
+        </div>
+      </div>
     </section>
 
     <section class="produtos-home">
-
       <h2>Produtos em destaque</h2>
 
       <div class="cards">
-
         <div class="card">
-
           <picture>
-
             <source
               media="(max-width: 750px)"
-              srcset="imagens/tecnologia-programacao-mobile.png"
+              srcset="imagens/ebooks/tecnologia-programacao/tecnologia-programacao-mobile.png"
               type="image/png">
 
             <source
               media="(max-width: 1050px)"
-              srcset="imagens/tecnologia-programacao-m.png"
+              srcset="imagens/ebooks/tecnologia-programacao/tecnologia-programacao-m.png"
               type="image/png">
 
             <img
-              src="imagens/tecnologia-programacao-g.png"
+              src="imagens/ebooks/tecnologia-programacao/tecnologia-programacao-g.png"
               alt="Tecnologia e Programação">
-
           </picture>
 
           <h3>Tecnologia e Programação</h3>
@@ -75,24 +116,23 @@
             desenvolvimento web e iniciarem na área tech.
           </p>
 
+          <p><i class="fa-solid fa-file-pdf"></i> Formato PDF</p>
+          <p><i class="fa-solid fa-laptop-code"></i> Guia para iniciantes</p>
+          <p><i class="fa-solid fa-bolt"></i> Conteúdo direto ao ponto</p>
+
           <span>R$ 9,90</span>
 
           <a href="produtos.html">
             Ver produto
           </a>
-
         </div>
-
       </div>
-
     </section>
 
   </main>
 
   <footer>
-
     <div class="footer-conteudo">
-
       <h2>VORYN Books</h2>
 
       <p>
@@ -109,10 +149,8 @@
       <span>
         © 2026 VORYN Books. Todos os direitos reservados.
       </span>
-
     </div>
-
   </footer>
-
+<script src="js/script.js"></script>
 </body>
 </html>

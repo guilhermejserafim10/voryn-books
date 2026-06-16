@@ -4,19 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contato | VORYN Books</title>
-  <link rel="stylesheet" href="style.css">
+
+  <link id="tema-site" rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="imagens/logo/favicon/favicon1/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
   <header>
-    <h1>VORYN Books</h1>
+    <div class="header-container">
 
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="produtos.html">Produtos</a>
-      <a href="sobre.html">Sobre</a>
-      <a href="contato.html">Contato</a>
-    </nav>
+      <div class="logo">
+        <img src="imagens/logo/favicon/favicon1/favicon.png" alt="Logo VORYN Books">
+        <h1>VORYN Books</h1>
+      </div>
+
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+
+      <button id="botao-tema" class="botao-tema" aria-label="Alternar tema">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+    </div>
   </header>
 
   <main>
@@ -32,7 +46,10 @@
       <div class="contato-box">
 
         <div class="contato-item">
-          <h3>Email</h3>
+          <h3>
+            <i class="fa-solid fa-envelope"></i>
+            Email
+          </h3>
 
           <a href="mailto:guilhermeserafim.facul@gmail.com">
             guilhermeserafim.facul@gmail.com
@@ -40,7 +57,10 @@
         </div>
 
         <div class="contato-item">
-          <h3>GitHub</h3>
+          <h3>
+            <i class="fa-brands fa-github"></i>
+            GitHub
+          </h3>
 
           <a href="https://github.com/guilhermejserafim10" target="_blank">
             github.com/guilhermejserafim10
@@ -48,7 +68,10 @@
         </div>
 
         <div class="contato-item">
-          <h3>Portfólio</h3>
+          <h3>
+            <i class="fa-solid fa-briefcase"></i>
+            Portfólio
+          </h3>
 
           <a href="https://guilherme-serafim.vercel.app" target="_blank">
             guilherme-serafim.vercel.app
@@ -84,6 +107,6 @@
     </div>
 
   </footer>
-
+<script src="js/script.js"></script>
 </body>
 </html>

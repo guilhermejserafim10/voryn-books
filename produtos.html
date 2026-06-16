@@ -5,21 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Produtos | VORYN Books</title>
 
-  <link rel="stylesheet" href="style.css">
+  <link id="tema-site" rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="imagens/logo/favicon/favicon1/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
   <header>
+    <div class="header-container">
 
-    <h1>VORYN Books</h1>
+      <div class="logo">
+        <img src="imagens/logo/favicon/favicon1/favicon.png" alt="Logo VORYN Books">
+        <h1>VORYN Books</h1>
+      </div>
 
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="produtos.html">Produtos</a>
-      <a href="sobre.html">Sobre</a>
-      <a href="contato.html">Contato</a>
-    </nav>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
 
+      <button id="botao-tema" class="botao-tema" aria-label="Alternar tema">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+    </div>
   </header>
 
   <main>
@@ -36,16 +47,16 @@
 
             <source
               media="(max-width: 750px)"
-              srcset="imagens/tecnologia-programacao-mobile.png"
+              srcset="imagens/ebooks/tecnologia-programacao/tecnologia-programacao-mobile.png"
               type="image/png">
 
             <source
               media="(max-width: 1050px)"
-              srcset="imagens/tecnologia-programacao-m.png"
+              srcset="imagens/ebooks/tecnologia-programacao/tecnologia-programacao-m.png"
               type="image/png">
 
             <img
-              src="imagens/tecnologia-programacao-g.png"
+              src="imagens/ebooks/tecnologia-programacao/tecnologia-programacao-g.png"
               alt="Tecnologia e Programação">
 
           </picture>
@@ -96,7 +107,7 @@
 
   </footer>
 
-  <script src="script.js"></script>
-
+  <script src="js/script.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
